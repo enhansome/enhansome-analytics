@@ -1,7 +1,7 @@
 name: Enhance Awesome List
 on:
   schedule:
-    - cron: '15 15 * * *'
+    - cron: '16 15 * * *'
   workflow_dispatch:
 permissions:
   contents: write          # required for the action's default auto_commit
